@@ -1,0 +1,203 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+header{
+position:fixed;
+width:100%;
+background:#111827;
+padding:20px;
+z-index:100;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+width:90%;
+margin:auto;
+}
+
+.logo{
+font-size:30px;
+}
+
+.logo span{
+color:#38bdf8;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav ul li a:hover{
+color:#38bdf8;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:60px;
+margin:15px;
+}
+
+.hero h2{
+color:#38bdf8;
+}
+
+.hero p{
+margin:20px auto;
+max-width:700px;
+line-height:30px;
+}
+
+.btn{
+padding:12px 25px;
+background:#38bdf8;
+color:white;
+text-decoration:none;
+border-radius:8px;
+display:inline-block;
+margin-top:20px;
+}
+
+section{
+padding:90px 10%;
+}
+
+h2{
+text-align:center;
+margin-bottom:40px;
+font-size:40px;
+}
+
+.cards{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+
+}
+
+.card{
+
+background:#1e293b;
+padding:30px;
+text-align:center;
+border-radius:10px;
+transition:.4s;
+
+}
+
+.card:hover{
+
+transform:translateY(-8px);
+
+}
+
+.card i{
+
+font-size:50px;
+color:#38bdf8;
+margin-bottom:20px;
+
+}
+
+.project-container{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+
+}
+
+.project{
+
+background:#1e293b;
+padding:25px;
+border-radius:10px;
+
+}
+
+.project:hover{
+
+background:#334155;
+
+}
+
+.social{
+
+margin-top:20px;
+
+}
+
+.social a{
+
+color:white;
+font-size:30px;
+margin:15px;
+
+}
+
+footer{
+
+text-align:center;
+padding:20px;
+background:#111827;
+
+}
+.profile-img{
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #38bdf8;
+}
+.hero-image{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.profile-img{
+    width:320px;
+    height:320px;
+    border-radius:50%;
+    object-fit:cover;
+    border:6px solid #38bdf8;
+    box-shadow:0 0 30px rgba(56,189,248,0.4);
+    transition:0.4s ease;
+}
+
+.profile-img:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 40px rgba(56,189,248,0.7);
+}
